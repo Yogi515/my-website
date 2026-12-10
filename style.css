@@ -1,24 +1,23 @@
 body {
   background: linear-gradient(135deg, #1a345e, #1a2a4a);
   min-height: 9vh;
-  font-family:
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: "poppins", sans-serif;
 }
 
 header {
   color: #ffffff;
-  font-size: 14px;
+  font-size: 12px;
+  font-family: "poppins";
 }
 
 h1 {
   color: #ffffff;
   text-align: center;
-  text-decoration: underline;
+  text-decoration: line-through;
   background-color: rgba(255, 255, 255, 0.16);
   border-radius: 16px;
   text-shadow: 0px 0px 8px blue;
+  font-family: "courier new";
 }
 
 p {
@@ -83,4 +82,59 @@ img {
   color: blue;
   transition: 0.5s;
   cursor: pointer;
+}
+
+.card {
+  max-width: 500px;
+  margin: 24px auto 0;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #8fb4e3;
+}
+
+.text-isi {
+  margin: 0;
+  font-size: 16px;
+  text-align: left;
+  line-height: 1.6;
+  border: 3px solid #8fb4e3;
+  background-color: rgba(143, 180, 227, 0.2);
+  padding: 12px;
+  border-radius: 50px 20px;
+  font-family: "jakarta sans";
+}
+
+.skills {
+  display: flex;
+  gap: 8px;
+  padding: 25px;
+  margin: 2px;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.skills li {
+  background-color: rgba(143, 180, 227, 0.2);
+  border: 3px solid #8fb4e3;
+  border-radius: 50px 25px;
+  font-size: 13px;
+  padding: 9px;
+  font-family: "courier new";
+}
+
+.teks-isi {
+  background-color: rgba(143, 180, 227, 0.2);
+  border: 1px solid #8fb4e3;
+  border-radius: 50px 12px;
+  padding: 10px;
+  font-style: oblique;
+  font-display: block;
 }
